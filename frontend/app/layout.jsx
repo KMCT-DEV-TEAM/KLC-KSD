@@ -47,6 +47,7 @@ export default function RootLayout({ children }) {
           async
           src="https://www.googletagmanager.com/gtm.js?id=GTM-5DCP9D6B"
         />
+
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
