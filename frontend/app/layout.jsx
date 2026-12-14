@@ -34,11 +34,27 @@ export const metadata = {
     description: 'Premier law institute in Kasaragod offering BA LLB and LLB programs.',
     images: ['/images/card.jpeg'], // The image that will show up on Twitter
   },
+  verification: {
+    google: 'KdpcW2E77y4df8HBPoe9tCKolbr2QYHAra9UFjpKTpI',
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-5DCP9D6B"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+      </head>
       <body className="antialiased bg-slate-50 text-slate-900 selection:bg-blue-500 selection:text-white">
         <div className="w-full max-w-full overflow-x-hidden flex flex-col min-h-screen relative">
           <PageTransitionLoader />
